@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil Biodata</title>
+  <style>
+    /* RESET */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background: #f4f6f9;
+      color: #333;
+    }
+
+    /* NAVBAR */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #007bff;
+      padding: 15px 30px;
+      color: #fff;
+    }
+    nav .brand {
+      font-size: 22px;
+      font-weight: bold;
+    }
+    nav .menu a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+    nav .menu a:hover {
+      color: #ffdd57;
+    }
+
+    /* HEADER */
+    .header {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      padding: 40px;
+      gap: 20px;
+      background: #fff;
+    }
+    .header h1 {
+      font-size: 30px;
+      margin-bottom: 10px;
+      color: #007bff;
+    }
+    .header p {
+      margin-bottom: 20px;
+      color: #555;
+    }
+    .header a {
+      display: inline-block;
+      background: #007bff;
+      color: #fff;
+      padding: 10px 20px;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+    .header a:hover {
+      background: #0056b3;
+    }
+    .header img {
+      width: 100%;
+      max-width: 400px;
+      border-radius: 10px;
+    }
+
+    /* ABOUT */
+    .about {
+      padding: 50px 20px;
+      text-align: center;
+      background: #e9f2ff;
+    }
+    .about h2 {
+      margin-bottom: 10px;
+      color: #007bff;
+    }
+    .about p {
+      margin-bottom: 30px;
+      color: #555;
+    }
+    .about .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .about .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .about .card h3 {
+      color: #007bff;
+      margin-bottom: 5px;
+    }
+
+    /* PORTFOLIO */
+    .portfolio {
+      padding: 50px 20px;
+      text-align: center;
+      background: #fff;
+    }
+    .portfolio h2 {
+      margin-bottom: 20px;
+      color: #007bff;
+    }
+    .portfolio .items {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .portfolio .item {
+      background: #f9f9f9;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .portfolio .item:hover {
+      transform: scale(1.03);
+    }
+    .portfolio .item img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .portfolio .item h3 {
+      margin: 10px;
+      font-size: 18px;
+      color: #007bff;
+    }
+    .portfolio .item p {
+      margin: 0 10px 15px;
+      font-size: 14px;
+      color: #555;
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #007bff;
+      color: #fff;
+      margin-top: 30px;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      .header {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      .header img {
+        margin: auto;
+      }
+      .about .grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 480px) {
+      nav {
+        flex-direction: column;
+        text-align: center;
+      }
+      .about .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="brand">Brand</div>
+    <div class="menu">
+      <a href="#header">Header</a>
+      <a href="#about">Biodata</a>
+      <a href="#portfolio">Portfolio</a>
+    </div>
+  </nav>
+
+  <!-- HEADER -->
+  <section id="header" class="header">
+    <div class="text">
+      <h1>Selamat Datang di Website Saya</h1>
+      <p>Ini adalah contoh header dengan dua kolom. Kolom kiri berisi teks seperti ini.</p>
+      <a href="#">Pelajari Lebih Lanjut</a>
+    </div>
+    <img src="foto-saya.jpg" alt="Foto Profil" width="400" height="400">
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>A brief introduction about myself</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Full Name</h3>
+        <p>Angela</p>
+      </div>
+      <div class="card">
+        <h3>Education</h3>
+        <p>S1 pendidikan guru</p>
+      </div>
+      <div class="card">
+        <h3>Pekerjaan</h3>
+        <p>guru</p>
+      </div>
+      <div class="card">
+        <h3>Hobi</h3>
+        <p>Masak, coding</p>
+      </div>
+      <div class="card">
+        <h3>Alamat</h3>
+        <p>NTT</p>
+      </div>
+      <div class="card">
+        <h3>Contact</h3>
+        <p>Angela@example.com</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio" class="portfolio">
+    <h2>Portofolio</h2>
+    <div class="items">
+      <div class="item">
+        <img src="foto_1.png" alt="Proyek 1">
+        <h3>Proyek 1</h3>
+        <p>Deskripsi proyek 1</p>
+      </div>
+      <div class="item">
+        <img src="foto_2.png" alt="Proyek 2">
+        <h3>Proyek 2</h3>
+        <p>Deskripsi proyek 2</p>
+      </div>
+      <div class="item">
+        <img src="foto_3.png" alt="Proyek 3">
+        <h3>Proyek 3</h3>
+        <p>Deskripsi proyek 3</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2024 Dodi. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
